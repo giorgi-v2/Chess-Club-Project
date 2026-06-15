@@ -32,6 +32,15 @@
     --border-gallery-hover: 1px solid #cbd5e1;
     --border-footer: 1px solid #34495e;
     
+    --color-piece-overlay: rgba(255, 255, 255, 0.25);
+    --color-signin-bg: #f7f9fa;
+    --color-registration-bg: #54a0ff;
+    --color-overlay-light: rgba(255, 255, 255, 0.2);
+    --color-shadow-dark: rgba(0, 0, 0, 0.1);
+    --color-shadow-light: rgba(0, 0, 0, 0.05);
+    --color-textarea-bg: #fffdf0;
+    --color-overlay-blue: rgba(41, 128, 185, 0.9);
+    
     --font-primary: Arial, Helvetica, sans-serif;
     --radius-standard: 4px;
     --radius-card: 6px;

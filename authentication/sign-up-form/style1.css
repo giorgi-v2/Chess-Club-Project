@@ -16,11 +16,11 @@
 }
 
 .registration-container {
-    background-color: #54a0ff;
+    background-color: var(--color-registration-bg);
     width: 100%;
     max-width: 450px;
     border-radius: var(--radius-container);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 15px var(--color-shadow-dark);
     display: flex;
     flex-direction: column;
 }
@@ -78,7 +78,7 @@
     flex-wrap: wrap;
     gap: 10px;
     align-items: center;
-    background-color: rgba(255, 255, 255, 0.2);
+    background-color: var(--color-overlay-light);
     padding: 10px;
     border-radius: var(--radius-standard);
 }

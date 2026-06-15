@@ -1,4 +1,4 @@
-/* style.css */
+
 
 body {
     display: flex;
@@ -59,7 +59,7 @@ a:hover {
     position: absolute;
     bottom: -40px;
     font-size: 24px;
-    color: rgba(255, 255, 255, 0.25); 
+    color: var(--color-piece-overlay); 
     animation: floatUp 6s linear infinite;
 }
 
@@ -201,12 +201,6 @@ th, td {
     margin: 10px 0;
 }
 
-.video {
-    width: 100%;
-    border-radius: var(--radius-card);
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-
 .formcontainer {
     flex-grow: 1;
     min-width: 280px;
@@ -214,7 +208,7 @@ th, td {
     border-radius: var(--radius-container);
     padding: 25px;
     background-color: var(--color-bg-card);
-    box-shadow: 0 8px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 8px 10px var(--color-shadow-light);
 }
 
 .survey-form {
@@ -254,7 +248,7 @@ th, td {
 .textarea-field {
     width: 100%;
     height: 90px;
-    background-color: #fffdf0;
+    background-color: var(--color-textarea-bg);
     border: 1px solid var(--border-line);
     border-radius: var(--radius-standard);
     resize: none;
@@ -308,7 +302,7 @@ th, td {
     border-radius: var(--radius-card);
     overflow: hidden;
     background-color: var(--color-bg-card);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 5px var(--color-shadow-light);
 }
     
 .gallery-item:hover {
@@ -330,7 +324,7 @@ th, td {
     right: 0;
     opacity: 0;
     transition: opacity 0.3s ease;
-    background-color: rgba(41, 128, 185, 0.9);
+    background-color: var(--color-overlay-blue);
 }
 
 .gallery-item:hover .overlay {
