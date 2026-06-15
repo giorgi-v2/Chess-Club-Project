@@ -1,5 +1,6 @@
 
-body {
+body,
+.page__body {
     display: flex;
     flex-direction: column;
     margin: 0;
@@ -26,7 +27,7 @@ a:hover {
     overflow: hidden;
 }
 
-.title {
+.header__title {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -38,12 +39,12 @@ a:hover {
     z-index: 2;
 }
 
-.icon {
+.header__icon {
     height: 35px;
     width: 35px;
 }
 
-.flying-pieces {
+.header__flying-pieces {
     position: absolute;
     top: 0;
     left: 0;
@@ -53,7 +54,7 @@ a:hover {
     pointer-events: none;
 }
 
-.piece {
+.header__piece {
     position: absolute;
     bottom: -40px;
     font-size: 24px;
@@ -61,37 +62,37 @@ a:hover {
     animation: floatUp 6s linear infinite;
 }
 
-.p1 {
+.header__piece--p1 {
     left: 10%;
     animation-duration: 5s;
     animation-delay: 0s;
 }
 
-.p2 {
+.header__piece--p2 {
     left: 25%;
     animation-duration: 7s;
     animation-delay: 2s;
 }
 
-.p3 {
+.header__piece--p3 {
     left: 40%;
     animation-duration: 6s;
     animation-delay: 1s;
 }
 
-.p4 {
+.header__piece--p4 {
     left: 60%;
     animation-duration: 8s;
     animation-delay: 3s;
 }
 
-.p5 {
+.header__piece--p5 {
     left: 75%;
     animation-duration: 5s;
     animation-delay: 0.5s;
 }
 
-.p6 {
+.header__piece--p6 {
     left: 90%;
     animation-duration: 7s;
     animation-delay: 1.5s;
@@ -125,16 +126,16 @@ a:hover {
     font-size: 15px;
 }
 
-.navigation-item {
+.navigation__item {
     color: var(--color-text-light);
     font-weight: bold;
 }
 
-.navigation-item:hover {
+.navigation__item:hover {
     color: var(--color-primary);
 }
 
-.container {
+.page__container {
     display: flex;
     flex-direction: row;
     min-height: 80vh;
@@ -147,33 +148,33 @@ a:hover {
     border-right: var(--border-main);
 }
 
-.sidebar-list {
+.sidebar__list {
     padding-left: 0;
     margin: 0;
 }
 
-.list-item {
+.sidebar__list-item {
     list-style: none;
     border-bottom: var(--border-main);
     padding: 16px 20px;
 }
 
-.list-item a {
+.sidebar__list-item a {
     font-weight: bold;
     color: var(--color-text-muted);
     display: block;
 }
 
-.list-item a:hover {
+.sidebar__list-item a:hover {
     color: var(--color-secondary);
 }
 
-.main {
+.page__main {
     flex-grow: 1;
     padding: 30px;
 }
 
-.board-and-desc-container {
+.page__content-wrapper {
     display: flex;
     flex-direction: row;
     gap: 30px;
@@ -193,42 +194,42 @@ th, td {
     vertical-align: middle;
 }
 
-.uneven th:nth-child(even), .uneven td:nth-child(even) {
+.board__row--uneven th:nth-child(even), .board__row--uneven td:nth-child(even) {
     background-color: var(--color-bg-alt-cell);
 }
 
-.even th:nth-child(odd), .even td:nth-child(odd) {
+.board__row--even th:nth-child(odd), .board__row--even td:nth-child(odd) {
     background-color: var(--color-bg-alt-cell);
 }
 
-.chess-icon {
+.board__icon {
     font-size: 34px;
     line-height: 52px;
     display: block;
 }
 
-.text-video-block {
+.page__intro {
     max-width: 340px;
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-.paragraph {
+.page__intro-text {
     margin: 0;
     line-height: 1.6;
     text-align: justify;
     font-size: 15px;
 }
 
-.line {
+.page__divider {
     height: 1px;
     background-color: var(--border-line);
     border: none;
     margin: 10px 0;
 }
 
-.formcontainer {
+.survey {
     flex-grow: 1;
     min-width: 280px;
     max-width: 360px;
@@ -238,25 +239,25 @@ th, td {
     box-shadow: 0 8px 10px var(--color-shadow-light);
 }
 
-.survey-form {
+.survey__form {
     display: flex;
     flex-direction: column;
     gap: 18px;
 }
 
-.input-container {
+.survey__input-container {
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
 
-.label {
+.survey__label {
     font-weight: bold;
     font-size: 14px;
     color: var(--color-text-label);
 }
 
-.radio-button-container {
+.survey__radio-group {
     display: flex;
     gap: 12px;
     align-items: center;
@@ -272,7 +273,7 @@ th, td {
     outline: none;
 }
 
-.textarea-field {
+.survey__textarea {
     width: 100%;
     height: 90px;
     background-color: var(--color-textarea-bg);
@@ -284,12 +285,12 @@ th, td {
     outline: none;
 }
 
-.button-container {
+.survey__button-container {
     display: flex;
     width: 100%;
 }
 
-.submit {
+.survey__submit {
     width: 100%;
     background-color: var(--color-primary);
     color: var(--color-text-light);
@@ -306,7 +307,7 @@ th, td {
     background-color: var(--color-primary-hover);
 }
 
-.gallery-title {
+.gallery__title {
     font-size: 22px;
     color: var(--color-text-label);
     border-top: var(--border-main);
@@ -321,7 +322,7 @@ th, td {
     flex-wrap: wrap;
 }
 
-.gallery-item {
+.gallery__item {
     position: relative;
     border: var(--border-gallery);
     width: 190px;
@@ -332,18 +333,18 @@ th, td {
     box-shadow: 0 2px 5px var(--color-shadow-light);
 }
     
-.gallery-item:hover {
+.gallery__item:hover {
     border-color: var(--border-gallery-hover);
 }
 
-.images {
+.gallery__image {
     display: block;
     width: 190px;
     height: 190px;
     object-fit: cover;
 }
    
-.overlay {
+.gallery__overlay {
     position: absolute;
     top: 0;
     bottom: 0;
@@ -354,11 +355,11 @@ th, td {
     background-color: var(--color-overlay-blue);
 }
 
-.gallery-item:hover .overlay {
+.gallery__item:hover .gallery__overlay {
     opacity: 1;
 }
 
-.text {
+.gallery__overlay-text {
     color: var(--color-text-light);
     font-size: 16px;
     font-weight: bold;
@@ -370,7 +371,7 @@ th, td {
     width: 90%;
 }
 
-.player-name {
+.gallery__player-name {
     padding: 10px;
     font-weight: bold;
     font-size: 14px;
@@ -388,7 +389,7 @@ th, td {
     margin-top: auto;
 }
 
-.info {
+.footer__content {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
@@ -398,38 +399,38 @@ th, td {
     flex-wrap: wrap;
 }
 
-.contact {
+.footer__section {
     display: flex;
     flex-direction: column;
     gap: 10px;
     min-width: 160px;
 }
 
-.labelh2 {
+.footer__section-title {
     margin: 0 0 5px 0;
     font-size: 18px;
     color: var(--color-primary);
     padding-bottom: 5px;
 }
 
-.info-elements {
+.footer__element {
     display: flex;
     flex-direction: column;
     gap: 2px;
 }
 
-.labelh4 {
+.footer__element-title {
     font-size: 13px;
     color: var(--color-text-footer);
     margin: 0;
 }
 
-.labelp {
+.footer__text {
     font-size: 14px;
     margin: 0;
 }
 
-.rights {
+.footer__rights {
     text-align: center;
     font-size: 13px;
     color: var(--color-text-rights);

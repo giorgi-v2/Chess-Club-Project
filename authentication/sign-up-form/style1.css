@@ -1,10 +1,10 @@
-.site {
+.page {
     background-color: var(--color-bg-light);
     margin: 0;
     font-family: var(--font-primary);
 }
 
-.body {
+.page__body {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -13,7 +13,7 @@
     box-sizing: border-box;
 }
 
-.registration-container {
+.registration {
     background-color: var(--color-registration-bg);
     width: 100%;
     max-width: 450px;
@@ -23,7 +23,7 @@
     flex-direction: column;
 }
 
-.picture {
+.registration__picture {
     width: 100%;
     background-color: var(--color-bg-card);
     display: flex;
@@ -33,34 +33,34 @@
     border-top-right-radius: var(--radius-container);
 }
 
-.picture img {
+.registration__picture img {
     width: 35%;
 }
 
-.form-wrapper {
+.registration__form {
     padding: 30px;
     display: flex;
     flex-direction: column;
     gap: 16px;
 }
 
-.input-field {
+.registration__input-field {
     display: flex;
     flex-direction: column;
     gap: 6px;
     width: 100%;
 }
 
-.input-field label {
+.registration__label {
     font-weight: bold;
     color: var(--color-text-light);
     font-size: 14px;
 }
 
-.input-field input[type="text"],
-.input-field input[type="email"],
-.input-field input[type="tel"],
-.input-field input[type="date"] {
+.registration__input[type="text"],
+.registration__input[type="email"],
+.registration__input[type="tel"],
+.registration__input[type="date"] {
     padding: 10px;
     border: 1px solid var(--color-text-light);
     border-radius: var(--radius-standard);
@@ -70,7 +70,7 @@
     outline: none;
 }
 
-.gender-options {
+.registration__gender-options {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -81,24 +81,24 @@
     border-radius: var(--radius-standard);
 }
 
-.gender-options label {
+.registration__gender-options label {
     font-weight: normal;
     color: var(--color-text-light);
     margin-right: 10px;
     font-size: 14px;
 }
 
-.inline-row {
+.registration__input-field--inline {
     flex-direction: row;
     align-items: center;
     gap: 15px;
 }
 
-.inline-row input {
+.registration__input-field--inline .registration__input {
     width: auto;
 }
 
-.submit-btn {
+.registration__submit {
     background-color: var(--color-success);
     color: var(--color-text-light);
     border: none;
@@ -108,8 +108,9 @@
     border-radius: var(--radius-standard);
     cursor: pointer;
     margin-top: 10px;
+    transition: background-color 0.2s ease;
 }
 
-.submit-btn:hover {
+.registration__submit:hover {
     background-color: var(--color-success-hover);
 }

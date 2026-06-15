@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="site">
+<html lang="en" class="page">
 <head>       
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,23 +7,23 @@
     <link rel="stylesheet" href="/variables.css">
     <link rel="stylesheet" href="/authentication/sign-in-form/style2.css">
 </head>
-<body class="body">
-    <div class="login-container">
-        <h3 class="text">Join our portal for weekly updates about Chess!</h3>
-        <div class="login-form-box">
-            <div class="picture">
+<body class="page__body">
+    <div class="login">
+        <h3 class="login__heading">Join our portal for weekly updates about Chess!</h3>
+        <div class="login__box">
+            <div class="login__picture">
                 <img src="/Assets/login.png" alt="Login Banner">
             </div>
-            <form class="login-form">
-                <div class="input-group">
-                    <label for="email">E-mail</label> 
-                    <input type="email" id="email" name="user_email" placeholder="example@mail.com" required>
+            <form class="login__form">
+                <div class="login__input-group">
+                    <label for="email" class="login__label">E-mail</label> 
+                    <input type="email" id="email" name="user_email" placeholder="example@mail.com" class="login__input" required>
                 </div>
-                <div class="input-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="user_password" placeholder="Password" required>
+                <div class="login__input-group">
+                    <label for="password" class="login__label">Password</label>
+                    <input type="password" id="password" name="user_password" placeholder="Password" class="login__input" required>
                 </div>
-                <button type="submit" class="button">Log in</button>
+                <button type="submit" class="login__button">Log in</button>
             </form>
         </div>
     </div>

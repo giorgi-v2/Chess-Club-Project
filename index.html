@@ -7,108 +7,108 @@
     <link rel="stylesheet" href="variables.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="body">
+<body class="page__body">
     <header class="header">
-        <div class="flying-pieces">
-            <span class="piece p1">♞</span>
-            <span class="piece p2">♟</span>
-            <span class="piece p3">♜</span>
-            <span class="piece p4">♛</span>
-            <span class="piece p5">♝</span>
-            <span class="piece p6">♚</span>
+        <div class="header__flying-pieces">
+            <span class="header__piece header__piece--p1">♞</span>
+            <span class="header__piece header__piece--p2">♟</span>
+            <span class="header__piece header__piece--p3">♜</span>
+            <span class="header__piece header__piece--p4">♛</span>
+            <span class="header__piece header__piece--p5">♝</span>
+            <span class="header__piece header__piece--p6">♚</span>
         </div>
 
-        <h1 class="title">
-            <img src="Assets/pic.png" alt="Club Logo" class="icon">
+        <h1 class="header__title">
+            <img src="Assets/pic.png" alt="Club Logo" class="header__icon">
             Welcome to the Chess Club
-            <img src="Assets/pic.png" alt="Club Logo" class="icon">
+            <img src="Assets/pic.png" alt="Club Logo" class="header__icon">
         </h1>
     </header>
 
     <nav class="navigation">
-        <a class="navigation-item" href="#">Main Page</a>
+        <a class="navigation__item" href="#">Main Page</a>
         |
-        <a class="navigation-item" href="https://en.wikipedia.org/wiki/Chess" target="_blank">About Chess</a>
+        <a class="navigation__item" href="https://en.wikipedia.org/wiki/Chess" target="_blank">About Chess</a>
         |
-        <a class="navigation-item signin" href="/authentication/sign-in-form/index.html" target="_blank">Log in</a>
+        <a class="navigation__item navigation__item--signin" href="/authentication/sign-in-form/index.html" target="_blank">Log in</a>
         |
-        <a class="navigation-item register" href="/authentication/sign-up-form/index.html" target="_blank">Registration</a>
+        <a class="navigation__item navigation__item--register" href="/authentication/sign-up-form/index.html" target="_blank">Registration</a>
     </nav>
 
-    <div class="container">
+    <div class="page__container">
         <aside class="sidebar">
-            <ul class="sidebar-list">
-                <li class="list-item"><a href="https://en.wikipedia.org/wiki/History_of_chess" target="_blank">History of Chess</a></li>
-                <li class="list-item"><a href="https://en.wikipedia.org/wiki/Rules_of_chess" target="_blank">Common Rules</a></li>
-                <li class="list-item"><a href="https://en.wikipedia.org/wiki/Algebraic_notation_(chess)" target="_blank">Notation</a></li>
-                <li class="list-item"><a href="https://en.wikipedia.org/wiki/Chess_strategy" target="_blank">Chess Strategy</a></li>
-                <li class="list-item"><a href="https://www.chess.com/" target="_blank">Play Chess</a></li>
+            <ul class="sidebar__list">
+                <li class="sidebar__list-item"><a href="https://en.wikipedia.org/wiki/History_of_chess" target="_blank">History of Chess</a></li>
+                <li class="sidebar__list-item"><a href="https://en.wikipedia.org/wiki/Rules_of_chess" target="_blank">Common Rules</a></li>
+                <li class="sidebar__list-item"><a href="https://en.wikipedia.org/wiki/Algebraic_notation_(chess)" target="_blank">Notation</a></li>
+                <li class="sidebar__list-item"><a href="https://en.wikipedia.org/wiki/Chess_strategy" target="_blank">Chess Strategy</a></li>
+                <li class="sidebar__list-item"><a href="https://www.chess.com/" target="_blank">Play Chess</a></li>
             </ul>
         </aside>
 
-        <main class="main content">
-            <div class="board-and-desc-container">
-                <table class="table">
-                    <tr class="uneven">
-                        <th><span class="chess-icon">&#9820;</span></th>
-                        <th><span class="chess-icon">&#9822;</span></th>
-                        <th><span class="chess-icon">&#9821;</span></th>
-                        <th><span class="chess-icon">&#9819;</span></th>
-                        <th><span class="chess-icon">&#9818;</span></th>
-                        <th><span class="chess-icon">&#9821;</span></th>
-                        <th><span class="chess-icon">&#9822;</span></th>
-                        <th><span class="chess-icon">&#9820;</span></th>
+        <main class="page__main">
+            <div class="page__content-wrapper">
+                <table class="board">
+                    <tr class="board__row board__row--uneven">
+                        <th><span class="board__icon">&#9820;</span></th>
+                        <th><span class="board__icon">&#9822;</span></th>
+                        <th><span class="board__icon">&#9821;</span></th>
+                        <th><span class="board__icon">&#9819;</span></th>
+                        <th><span class="board__icon">&#9818;</span></th>
+                        <th><span class="board__icon">&#9821;</span></th>
+                        <th><span class="board__icon">&#9822;</span></th>
+                        <th><span class="board__icon">&#9820;</span></th>
                     </tr>
-                    <tr class="even">
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
-                        <td><span class="chess-icon">&#9823;</span></td>
+                    <tr class="board__row board__row--even">
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
+                        <td><span class="board__icon">&#9823;</span></td>
                     </tr>
-                    <tr class="uneven"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                    <tr class="even"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                    <tr class="uneven"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                    <tr class="even"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-                    <tr class="uneven">
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
-                        <td><span class="chess-icon">&#9817;</span></td>
+                    <tr class="board__row board__row--uneven"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="board__row board__row--even"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="board__row board__row--uneven"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="board__row board__row--even"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="board__row board__row--uneven">
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
+                        <td><span class="board__icon">&#9817;</span></td>
                     </tr>
-                    <tr class="even">
-                        <td><span class="chess-icon">&#9814;</span></td>
-                        <td><span class="chess-icon">&#9816;</span></td>
-                        <td><span class="chess-icon">&#9815;</span></td>
-                        <td><span class="chess-icon">&#9813;</span></td>
-                        <td><span class="chess-icon">&#9812;</span></td>
-                        <td><span class="chess-icon">&#9815;</span></td>
-                        <td><span class="chess-icon">&#9816;</span></td>
-                        <td><span class="chess-icon">&#9814;</span></td>
+                    <tr class="board__row board__row--even">
+                        <td><span class="board__icon">&#9814;</span></td>
+                        <td><span class="board__icon">&#9816;</span></td>
+                        <td><span class="board__icon">&#9815;</span></td>
+                        <td><span class="board__icon">&#9813;</span></td>
+                        <td><span class="board__icon">&#9812;</span></td>
+                        <td><span class="board__icon">&#9815;</span></td>
+                        <td><span class="board__icon">&#9816;</span></td>
+                        <td><span class="board__icon">&#9814;</span></td>
                     </tr>
                 </table>
 
-                <div class="text-video-block">
-                    <p class="paragraph">
+                <div class="page__intro">
+                    <p class="page__intro-text">
                         Chess is a two-player strategy game played on an eight-by-eight board. Each player begins with sixteen pieces including a king, queen, rooks, bishops, knights, and pawns. Every piece has its own unique way of moving across the board.
                     </p>
-                    <p class="paragraph">
+                    <p class="page__intro-text">
                         Players take turns moving one piece at a time. The main objective is to checkmate the opponent's king. Chess encourages strategic thinking, visualization, and deep planning.
                     </p>
                 </div>
 
-                <div class="formcontainer">
-                    <form action="#" class="survey-form">
-                        <div class="input-container">
-                            <label class="label">Have you ever played Chess?</label>
-                            <div class="radio-button-container">
+                <div class="survey">
+                    <form action="#" class="survey__form">
+                        <div class="survey__input-container">
+                            <label class="survey__label">Have you ever played Chess?</label>
+                            <div class="survey__radio-group">
                                 <input type="radio" id="yes" name="played_before" value="yes">
                                 <label for="yes">Yes</label>
                                 <input type="radio" id="no" name="played_before" value="no">
@@ -116,9 +116,9 @@
                             </div>
                         </div>
 
-                        <div class="input-container">
-                            <label for="experience" class="label">How long have you been playing?</label>
-                            <select name="experience" id="experience">
+                        <div class="survey__input-container">
+                            <label for="experience" class="survey__label">How long have you been playing?</label>
+                            <select name="experience" id="experience" class="survey__select">
                                 <option value="less-6m">Less than 6 months</option>
                                 <option value="6m">6 months</option>
                                 <option value="1y">1 year</option>
@@ -126,80 +126,80 @@
                             </select>
                         </div>
 
-                        <div class="input-container">
-                            <label for="about" class="label">Tell us about yourself</label>
-                            <textarea id="about" name="about_user" class="textarea-field"></textarea>
+                        <div class="survey__input-container">
+                            <label for="about" class="survey__label">Tell us about yourself</label>
+                            <textarea id="about" name="about_user" class="survey__textarea"></textarea>
                         </div>
                         
-                        <div class="button-container">
-                            <button type="submit" class="submit">Submit</button>
+                        <div class="survey__button-container">
+                            <button type="submit" class="survey__submit">Submit</button>
                         </div>
                     </form>
                 </div>
             </div>
 
-            <h2 class="gallery-title">Famous Grandmasters</h2>
+            <h2 class="gallery__title">Famous Grandmasters</h2>
             <div class="gallery">
-                <div class="gallery-item">
+                <div class="gallery__item">
                     <a target="_blank" href="Assets/kasparov.png">
-                        <img src="Assets/kasparov.png" alt="Garry Kasparov" class="images">
-                        <div class="overlay"><div class="text">Garry Kasparov</div></div>
+                        <img src="Assets/kasparov.png" alt="Garry Kasparov" class="gallery__image">
+                        <div class="gallery__overlay"><div class="gallery__overlay-text">Garry Kasparov</div></div>
                     </a>
-                    <div class="player-name">Garry Kasparov</div>
+                    <div class="gallery__player-name">Garry Kasparov</div>
                 </div>
 
-                <div class="gallery-item">
+                <div class="gallery__item">
                     <a target="_blank" href="Assets/fischer.png">
-                        <img src="Assets/fischer.png" alt="Bobby Fischer" class="images">
-                        <div class="overlay"><div class="text">Bobby Fischer</div></div>
+                        <img src="Assets/fischer.png" alt="Bobby Fischer" class="gallery__image">
+                        <div class="gallery__overlay"><div class="gallery__overlay-text">Bobby Fischer</div></div>
                     </a>
-                    <div class="player-name">Bobby Fischer</div>
+                    <div class="gallery__player-name">Bobby Fischer</div>
                 </div>
 
-                <div class="gallery-item">
+                <div class="gallery__item">
                     <a target="_blank" href="Assets/carlsen.png">
-                        <img src="Assets/carlsen.png" alt="Magnus Carlsen" class="images">
-                        <div class="overlay"><div class="text">Magnus Carlsen</div></div>
+                        <img src="Assets/carlsen.png" alt="Magnus Carlsen" class="gallery__image">
+                        <div class="gallery__overlay"><div class="gallery__overlay-text">Magnus Carlsen</div></div>
                     </a>
-                    <div class="player-name">Magnus Carlsen</div>
+                    <div class="gallery__player-name">Magnus Carlsen</div>
                 </div>
             </div>
         </main>
     </div>
 
     <footer class="footer">
-        <div class="info">
-            <div class="contact">
-                <h2 class="labelh2">Contact</h2>
-                <div class="info-elements">
-                    <h4 class="labelh4">Address</h4>
-                    <p class="labelp">Georgia, Tbilisi, Tsotne-Dadiani str.</p>
+        <div class="footer__content">
+            <div class="footer__section">
+                <h2 class="footer__section-title">Contact</h2>
+                <div class="footer__element">
+                    <h4 class="footer__element-title">Address</h4>
+                    <p class="footer__text">Georgia, Tbilisi, Tsotne-Dadiani str.</p>
                 </div>
-                <div class="info-elements">
-                    <h4 class="labelh4">Phone Number</h4>
-                    <p class="labelp">(+995) 032 2 123 456</p>
+                <div class="footer__element">
+                    <h4 class="footer__element-title">Phone Number</h4>
+                    <p class="footer__text">(+995) 032 2 123 456</p>
                 </div>
-                <div class="info-elements">
-                    <h4 class="labelh4">E-mail</h4>
-                    <p class="labelp">example@gmail.com</p>
+                <div class="footer__element">
+                    <h4 class="footer__element-title">E-mail</h4>
+                    <p class="footer__text">example@gmail.com</p>
                 </div>
             </div>
-            <div class="contact">
-                <h2 class="labelh2">Clubs</h2>
-                <p class="labelp">Book Club</p>
-                <p class="labelp">Mathematical Club</p>
-                <p class="labelp">Chess Club</p>
-                <p class="labelp">Art Club</p>
+            <div class="footer__section">
+                <h2 class="footer__section-title">Clubs</h2>
+                <p class="footer__text">Book Club</p>
+                <p class="footer__text">Mathematical Club</p>
+                <p class="footer__text">Chess Club</p>
+                <p class="footer__text">Art Club</p>
             </div>
-            <div class="contact">
-                <h2 class="labelh2">Policy</h2>
-                <p class="labelp">Structure</p>
-                <p class="labelp">Clubs</p>
-                <p class="labelp">Account</p>
-                <p class="labelp">Library</p>
+            <div class="footer__section">
+                <h2 class="footer__section-title">Policy</h2>
+                <p class="footer__text">Structure</p>
+                <p class="footer__text">Clubs</p>
+                <p class="footer__text">Account</p>
+                <p class="footer__text">Library</p>
             </div>
         </div>
-        <div class="rights">
+        <div class="footer__rights">
             <p>All rights reserved 2026 &copy;</p>
         </div>
     </footer>

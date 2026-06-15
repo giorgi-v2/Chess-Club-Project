@@ -1,10 +1,10 @@
-.site {
+.page {
     background-color: var(--color-signin-bg);
     margin: 0;
     font-family: var(--font-primary);
 }
 
-.body {
+.page__body {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -12,7 +12,7 @@
     margin: 0;
 }
 
-.login-container {
+.login {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -21,7 +21,7 @@
     padding: 20px;
 }
 
-.text {
+.login__heading {
     text-align: center;
     color: var(--color-text-dark);
     font-size: 18px;
@@ -29,7 +29,7 @@
     line-height: 1.4;
 }
 
-.login-form-box {
+.login__box {
     background-color: var(--color-login-orange);
     border-radius: var(--radius-container);
     width: 100%;
@@ -42,38 +42,38 @@
     box-shadow: 0 4px 12px var(--color-shadow-dark);
 }
 
-.picture {
+.login__picture {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-.picture img {
+.login__picture img {
     width: 50%;
     border-radius: var(--radius-standard);
 }
 
-.login-form {
+.login__form {
     display: flex;
     flex-direction: column;
     gap: 15px;
     width: 100%;
 }
 
-.input-group {
+.login__input-group {
     display: flex;
     flex-direction: column;
     gap: 6px;
     width: 100%;
 }
 
-.input-group label {
+.login__label {
     font-weight: bold;
     color: var(--color-text-light);
     font-size: 14px;
 }
 
-.input-group input {
+.login__input {
     padding: 10px;
     border: 1px solid var(--color-text-light);
     border-radius: var(--radius-standard);
@@ -81,7 +81,7 @@
     outline: none;
 }
 
-.button {
+.login__button {
     border: none;
     padding: 12px;
     background-color: var(--color-login-btn);
@@ -91,8 +91,9 @@
     border-radius: var(--radius-standard);
     cursor: pointer;
     margin-top: 10px;
+    transition: background-color 0.2s ease;
 }
 
-.button:hover {
+.login__button:hover {
     background-color: var(--color-login-btn-hover);
 }
