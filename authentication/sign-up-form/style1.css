@@ -1,12 +1,10 @@
-/* style1.css */
-
 .site {
     background-color: var(--color-bg-light);
     margin: 0;
     font-family: var(--font-primary);
 }
 
-.body { 
+.body {
     display: flex;
     justify-content: center;
     align-items: center;

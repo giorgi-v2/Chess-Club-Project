@@ -1,12 +1,10 @@
-/* style2.css */
-
 .site {
     background-color: var(--color-signin-bg);
     margin: 0;
     font-family: var(--font-primary);
 }
 
-.body { 
+.body {
     display: flex;
     justify-content: center;
     align-items: center;
