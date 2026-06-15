@@ -1,0 +1,39 @@
+:root {
+    --color-bg-main: #fcfbf7;
+    --color-bg-light: #f1f5f9;
+    --color-bg-card: #ffffff;
+    --color-bg-sidebar: #fcfbf7;
+    --color-bg-alt-cell: #b8bfc2;
+    
+    --color-primary: #ffaf26;
+    --color-primary-hover: #e09616;
+    --color-secondary: #2c3e50;
+    --color-accent: #e67e22;
+    --color-link-hover: #2980b9;
+    
+    --color-success: #2ed573;
+    --color-success-hover: #26af5f;
+    --color-login-orange: #ff9f43;
+    --color-login-btn: #10ac84;
+    --color-login-btn-hover: #0f9b76;
+    
+    --color-text-dark: #333333;
+    --color-text-muted: #7f8c8d;
+    --color-text-light: #ffffff;
+    --color-text-label: #2c3e50;
+    --color-text-subtle: #475569;
+    --color-text-footer: #bdc3c7;
+    --color-text-rights: #95a5a6;
+    
+    --border-main: 1px solid #dadada;
+    --border-board: 2px solid #333333;
+    --border-line: 1px solid #cccccc;
+    --border-gallery: 1px solid #e2e8f0;
+    --border-gallery-hover: 1px solid #cbd5e1;
+    --border-footer: 1px solid #34495e;
+    
+    --font-primary: Arial, Helvetica, sans-serif;
+    --radius-standard: 4px;
+    --radius-card: 6px;
+    --radius-container: 8px;
+}

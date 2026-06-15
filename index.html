@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Club</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+</head>    
+<body class="body">
+    <header class="header">
+        <!-- Floating background elements -->
+        <div class="flying-pieces">
+            <span class="piece p1">♞</span>
+            <span class="piece p2">♟</span>
+            <span class="piece p3">♜</span>
+            <span class="piece p4">♛</span>
+            <span class="piece p5">♝</span>
+            <span class="piece p6">♚</span>
+        </div>
+
+        <h1 class="title">
+            <img src="Assets/pic.png" alt="Club Logo" class="icon">
+            Welcome to the Chess Club
+            <img src="Assets/pic.png" alt="Club Logo" class="icon">
+        </h1>   
+    </header>
+
+    <nav class="navigation">
+        <a class="navigation-item" href="#">Main Page</a>
+        |
+        <a class="navigation-item" href="https://en.wikipedia.org/wiki/Chess" target="_blank">About Chess</a>
+        |
+        <a class="navigation-item signin" href="/authentication/sign-in-form/index.html" target="_blank">Log in</a>
+        |
+        <a class="navigation-item register" href="/authentication/sign-up-form/index.html" target="_blank">Registration</a>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar">
+            <ul class="sidebar-list">
+                <li class="list-item"><a href="https://en.wikipedia.org/wiki/History_of_chess" target="_blank">History of Chess</a></li>
+                <li class="list-item"><a href="https://en.wikipedia.org/wiki/Rules_of_chess" target="_blank">Common Rules</a></li>
+                <li class="list-item"><a href="https://en.wikipedia.org/wiki/Algebraic_notation_(chess)" target="_blank">Notation</a></li>
+                <li class="list-item"><a href="https://en.wikipedia.org/wiki/Chess_strategy" target="_blank">Chess Strategy</a></li>
+                <li class="list-item"><a href="https://www.chess.com/" target="_blank">Play Chess</a></li>
+            </ul>
+        </aside>
+
+        <main class="main content">
+            <div class="board-and-desc-container">
+                <!-- Custom Chess Board Table -->
+                <table class="table">
+                    <tr class="uneven">
+                        <th><span class="chess-icon">&#9820;</span></th>
+                        <th><span class="chess-icon">&#9822;</span></th>
+                        <th><span class="chess-icon">&#9821;</span></th>
+                        <th><span class="chess-icon">&#9819;</span></th>
+                        <th><span class="chess-icon">&#9818;</span></th>
+                        <th><span class="chess-icon">&#9821;</span></th>
+                        <th><span class="chess-icon">&#9822;</span></th>
+                        <th><span class="chess-icon">&#9820;</span></th>
+                    </tr>
+                    <tr class="even">
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                        <td><span class="chess-icon">&#9823;</span></td>
+                    </tr>
+                    <tr class="uneven"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="even"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="uneven"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="even"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr class="uneven">
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                        <td><span class="chess-icon">&#9817;</span></td>
+                    </tr>
+                    <tr class="even">
+                        <td><span class="chess-icon">&#9814;</span></td>
+                        <td><span class="chess-icon">&#9816;</span></td>
+                        <td><span class="chess-icon">&#9815;</span></td>
+                        <td><span class="chess-icon">&#9813;</span></td>
+                        <td><span class="chess-icon">&#9812;</span></td>
+                        <td><span class="chess-icon">&#9815;</span></td>
+                        <td><span class="chess-icon">&#9816;</span></td>
+                        <td><span class="chess-icon">&#9814;</span></td>
+                    </tr>
+                </table>
+
+                <div class="text-video-block">
+                    <p class="paragraph">
+                        Chess is a two-player strategy game played on an eight-by-eight board. Each player begins with sixteen pieces including a king, queen, rooks, bishops, knights, and pawns. Every piece has its own unique way of moving across the board.
+                    </p>
+                    <p class="paragraph">
+                        Players take turns moving one piece at a time. The main objective is to checkmate the opponent's king. Chess encourages strategic thinking, visualization, and deep planning.
+                    </p>
+                    <hr class="line">
+                    <video controls src="Assets/game.mp4" type="video/mp4" class="video"></video>
+                </div>
+
+                <!-- Interactive Survey Form -->
+                <div class="formcontainer">
+                    <form action="#" class="survey-form">
+                        <div class="input-container">
+                            <label class="label">Have you ever played Chess?</label>
+                            <div class="radio-button-container">
+                                <input type="radio" id="yes" name="played_before" value="yes">
+                                <label for="yes">Yes</label>
+                                <input type="radio" id="no" name="played_before" value="no">
+                                <label for="no">No</label>
+                            </div> 
+                        </div>
+
+                        <div class="input-container">
+                            <label for="experience" class="label">How long have you been playing?</label>
+                            <select name="experience" id="experience">
+                                <option value="less-6m">Less than 6 months</option>
+                                <option value="6m">6 months</option>
+                                <option value="1y">1 year</option>
+                                <option value="1y-plus">1+ years</option>
+                            </select>
+                        </div>
+
+                        <div class="input-container">
+                            <label for="about" class="label">Tell us about yourself</label> 
+                            <textarea id="about" name="about_user" class="textarea-field"></textarea>
+                        </div>
+                        
+                        <div class="button-container">
+                            <button type="submit" class="submit">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Grandmasters Gallery Section -->
+            <h2 class="gallery-title">Famous Grandmasters</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <a target="_blank" href="Assets/kasparov.png">
+                        <img src="Assets/kasparov.png" alt="Garry Kasparov" class="images">
+                        <div class="overlay"><div class="text">Garry Kasparov</div></div>
+                    </a>
+                    <div class="player-name">Garry Kasparov</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a target="_blank" href="Assets/fischer.png">
+                        <img src="Assets/fischer.png" alt="Bobby Fischer" class="images">
+                        <div class="overlay"><div class="text">Bobby Fischer</div></div>
+                    </a>
+                    <div class="player-name">Bobby Fischer</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a target="_blank" href="Assets/carlsen.png">
+                        <img src="Assets/carlsen.png" alt="Magnus Carlsen" class="images">
+                        <div class="overlay"><div class="text">Magnus Carlsen</div></div>
+                    </a>
+                    <div class="player-name">Magnus Carlsen</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="info">
+            <div class="contact">
+                <h2 class="labelh2">Contact</h2>
+                <div class="info-elements">
+                    <h4 class="labelh4">Address</h4>
+                    <p class="labelp">Georgia, Tbilisi, Tsotne-Dadiani str.</p>
+                </div>
+                <div class="info-elements">
+                    <h4 class="labelh4">Phone Number</h4>
+                    <p class="labelp">(+995) 032 2 123 456</p>
+                </div>
+                <div class="info-elements">
+                    <h4 class="labelh4">E-mail</h4>
+                    <p class="labelp">example@gmail.com</p>
+                </div>
+            </div>
+            <div class="contact">
+                <h2 class="labelh2">Clubs</h2>
+                <p class="labelp">Book Club</p>
+                <p class="labelp">Mathematical Club</p>
+                <p class="labelp">Chess Club</p>
+                <p class="labelp">Art Club</p>
+            </div>
+            <div class="contact">
+                <h2 class="labelh2">Policy</h2>
+                <p class="labelp">Structure</p>
+                <p class="labelp">Clubs</p>
+                <p class="labelp">Account</p>
+                <p class="labelp">Library</p>
+            </div>
+        </div>
+        <div class="rights">
+            <p>All rights reserved 2026 &copy;</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* style2.css */
+
+.site {
+    background-color: #f7f9fa;
+    margin: 0;
+    font-family: var(--font-primary);
+}
+
+.body { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.text {
+    text-align: center;
+    color: var(--color-text-dark);
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.login-form-box {
+    background-color: var(--color-login-orange);
+    border-radius: var(--radius-container);
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.picture {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.picture img {
+    width: 50%;
+    border-radius: var(--radius-standard);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: var(--color-text-light);
+    font-size: 14px;
+}
+
+.input-group input {
+    padding: 10px;
+    border: 1px solid var(--color-text-light);
+    border-radius: var(--radius-standard);
+    font-size: 14px;
+    outline: none;
+}
+
+.button {
+    border: none;
+    padding: 12px;
+    background-color: var(--color-login-btn);
+    color: var(--color-text-light);
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: var(--radius-standard);
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: var(--color-login-btn-hover);
+}
